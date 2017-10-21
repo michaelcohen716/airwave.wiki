@@ -8,7 +8,7 @@
 * [Routes](https://github.com/michaelcohen716/airwave_app/wiki/Routes)
 * [Sample State](https://github.com/michaelcohen716/airwave_app/wiki/Sample-State)
 * [Component Hierarchy](https://github.com/michaelcohen716/airwave_app/wiki/Component-Hierarchy)
-* Wireframes
+* [Wireframes](https://github.com/michaelcohen716/airwave_app/wiki/Wireframes)
 
 
 
