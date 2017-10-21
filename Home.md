@@ -7,7 +7,7 @@ Welcome to the airwave_app wiki!
 * [Schema](https://github.com/michaelcohen716/airwave_app/wiki/Schema)
 * [Routes](https://github.com/michaelcohen716/airwave_app/wiki/Routes)
 * [Sample State](https://github.com/michaelcohen716/airwave_app/wiki/Sample-State)
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/michaelcohen716/airwave_app/wiki/Component-Hierarchy)
 * Wireframes
 * 
 
