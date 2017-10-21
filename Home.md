@@ -1,4 +1,4 @@
-[Wireframes](https://github.com/michaelcohen716/airwave_app/wiki/Wireframes)Welcome to the airwave_app wiki!
+Welcome to airwave
 
 # airwave Proposal
 
