@@ -4,7 +4,7 @@ Welcome to the airwave_app wiki!
 
 [airwave Heroku] (this link doesn't work yet)
 * MVP List
-* Schema
+* [Schema](https://github.com/michaelcohen716/airwave_app/wiki/Schema)
 * Routes
 * Sample State
 * Component Hierarchy
