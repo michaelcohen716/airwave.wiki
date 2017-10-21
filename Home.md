@@ -1,4 +1,4 @@
-Welcome to the airwave_app wiki!
+[Wireframes](https://github.com/michaelcohen716/airwave_app/wiki/Wireframes)Welcome to the airwave_app wiki!
 
 # airwave Proposal
 
@@ -9,6 +9,6 @@ Welcome to the airwave_app wiki!
 * [Sample State](https://github.com/michaelcohen716/airwave_app/wiki/Sample-State)
 * [Component Hierarchy](https://github.com/michaelcohen716/airwave_app/wiki/Component-Hierarchy)
 * Wireframes
-* 
+
 
 
