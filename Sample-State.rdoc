@@ -1,4 +1,4 @@
-state: {
+
   entities: {
     series_in_showcase: {
       206: {
@@ -43,7 +43,7 @@ state: {
   errors: {
     login: ["Incorrect login credentials"]
   }
-}
+
 
   
         
