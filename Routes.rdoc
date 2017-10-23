@@ -1,4 +1,4 @@
-Frontend
+((*Frontend*))
 * '/' - home page
 * '/signup'
 * '/tv' - show index
@@ -6,13 +6,13 @@ Frontend
 * '/:series_name' - show show
 * '/watch/:episode_id' - episode/movie show
 
-API Endpoints
-* User
-  * POST 'api/users' for signup
-* Watch
-  * GET 'api/videos/:episode_id'
-* Shows
-  * GET 'api/show/:series_id'
-* Comments
-  * POST 'api/videos/:episode_id'
-  * DELETE 'api/videos/:episode_id'
+((*API Endpoints*))
+User
+* POST 'api/users' for signup
+Watch
+* GET 'api/videos/:episode_id'
+Shows
+* GET 'api/show/:series_id'
+Comments
+* POST 'api/videos/:episode_id'
+* DELETE 'api/videos/:episode_id'
