@@ -1,4 +1,4 @@
-airwave, a Hulu clone, is a subscription video content platform where users can watch vintage TV shows and movies. Users can add shows or movies to their watchlist, comment on episode pages or search for content by genre.
+Airwave, a Hulu clone, is a subscription video content platform where users can watch vintage TV shows and movies. Users can add shows or movies to their watchlist, comment on episode pages or search for content by genre.
 
 1. New account creation, login, and guest/demo login
 
