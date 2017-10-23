@@ -1,6 +1,6 @@
-Welcome to airwave
+Welcome to Airwave
 
-# airwave Proposal
+# Airwave Proposal
 
 * Heroku link upcoming
 * [MVP List](https://github.com/michaelcohen716/airwave_app/wiki/MVP-List)
