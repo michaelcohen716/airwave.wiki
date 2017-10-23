@@ -7,9 +7,9 @@ Airwave, a Hulu clone, is a subscription video content platform where users can 
 3. Hosting on Heroku
 
 4. Comments
-  * Users can comment on episode/movie pages
-  * Users can reply to comments on episode pages
-  * Seeded and styled adequately to demonstrate feature 
+** Users can comment on episode/movie pages
+* Users can reply to comments on episode pages
+* Seeded and styled adequately to demonstrate feature 
 
 5. Watchlist
 * Users can add or remove episodes/movies from their watchlist
