@@ -1,4 +1,4 @@
-((*Frontend*))
+== Frontend
 * '/' - home page
 * '/signup'
 * '/tv' - show index
@@ -6,7 +6,7 @@
 * '/:series_name' - show show
 * '/watch/:episode_id' - episode/movie show
 
-((*API Endpoints*))
+== API Endpoints
 User
 * POST 'api/users' for signup
 Watch
