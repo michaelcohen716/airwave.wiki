@@ -2,7 +2,7 @@ Welcome to airwave
 
 # airwave Proposal
 
-[airwave Heroku] (this link doesn't work yet)
+* Heroku link soon
 * [MVP List](https://github.com/michaelcohen716/airwave_app/wiki/MVP-List)
 * [Schema](https://github.com/michaelcohen716/airwave_app/wiki/Schema)
 * [Routes](https://github.com/michaelcohen716/airwave_app/wiki/Routes)
