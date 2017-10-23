@@ -7,7 +7,7 @@ Home page
     * SearchBar
     * AccountNav
       * Buttons
-      * Dropdowns
+        * Dropdowns
   * Showcase
     * Showcase items
       * Show link
