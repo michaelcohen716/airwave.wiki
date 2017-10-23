@@ -10,5 +10,8 @@ Welcome to Airwave
 * [Component Hierarchy](https://github.com/michaelcohen716/airwave_app/wiki/Component-Hierarchy)
 * [Wireframes](https://github.com/michaelcohen716/airwave_app/wiki/Wireframes)
 
+# Timeline
+**Step #1**: Back end setup, back and front end authentication - 2 days
+
 
 
