@@ -1,11 +1,10 @@
-Home page
-{
+state: {
   entities: {
     series_in_showcase: {
       206: {
         id: 206,
         name: 'Felix the Cat',
-        description: 'Felix goes on adventures and gets in trouble along the way',
+        description: 'Felix goes on wacky adventures, making friends, enemies, and trouble',
         genre: 'animated',
         asset_path: '/assets/series/206'
       }
@@ -24,4 +23,27 @@ Home page
       443: { ... },
       132: { ... } 
     }
+  user: {
+    64: {
+      id: 64,
+      username: 'michaelcomputer345'
+    }
+  }
+  ui: {
+    modal: false,
+    loading: false,
+    dropdown_render: 'TV'
+  }
+  session: {
+    currentUser: {
+      id: 64,
+      username: 'michaelcomputer345'
+    }
+  }
+  errors: {
+    login: ["Incorrect login credentials"]
+  }
+}
+
+  
         
