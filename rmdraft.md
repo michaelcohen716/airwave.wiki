@@ -13,5 +13,6 @@ tables,
 
 future
 search,
-improving play-bar
+improving play-bar,
+carousel
 
